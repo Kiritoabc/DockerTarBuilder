@@ -1,2 +1,5 @@
 
 .DS_Store
+
+# Local GitHub Actions artifact downloads (large binaries; do not commit)
+artifact-my-artifact/
